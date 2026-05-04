@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Home</title>
+</head>
+
+<body>
+    <!-- navbar -->
+
+    <nav class="bg-green-800 w-full z-20 top-0 start-0 ">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <span class="self-center text-[25px] text-heading font-bold whitespace-nowrap">Plant Matchmaker</span>
+            </a>
+            <button data-collapse-toggle="navbar-default" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+                aria-controls="navbar-default" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14" />
+                </svg>
+            </button>
+            <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+                <ul
+                    class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+                    <li>
+                        <a href="home.html"
+                            class="block py-2 px-3 text-black hover:underline bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="product.html"
+                            class="block py-2 px-3 text-black hover:underline bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">Product</a>
+                    <li>
+                        <a href="about.html"
+                            class="block py-2 px-3 text-black hover:underline bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">About</a>
+                    </li>
+                    <li>
+                        <a href="contact.html"
+                            class="block py-2 px-3 text-black hover:underline bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <div class="bg-gray-50 min-h-screen font-sans antialiased">
+        <main class="max-w-7xl mx-auto px-4 py-12 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-x-12">
+
+                <div class="space-y-6">
+                    <div class="aspect-w-4 aspect-h-3 overflow-hidden rounded-2xl bg-gray-200">
+                        <div class="relative flex items-center justify-center h-96 bg-emerald-100 group cursor-pointer">
+                            <span class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-all"></span>
+                            <div class="z-10 text-center">
+                                <div>
+                                    <iframe width="560" height="315"
+                                        src="https://www.youtube.com/embed/zFmeeMZioio?si=wSq-cUtVJgMXtOUu"
+                                        title="YouTube video player" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                </div>
+                                <p class="font-bold text-emerald-900 text-lg underline">Watch: Growth Stages & Care
+                                    Guide</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10 lg:mt-0 px-4">
+                    <h1 class="text-4xl font-extrabold text-gray-900 tracking-tight">Monstera Deliciosa</h1>
+                    <p class="text-xl text-gray-500 mt-2">The "Swiss Cheese" Plant</p>
+
+                    <div class="mt-6 flex items-center space-x-4">
+                        <span class="text-3xl font-bold text-emerald-700">$45.00</span>
+                        <span
+                            class="bg-red-100 text-red-700 text-xs font-bold px-2.5 py-0.5 rounded-full uppercase">Toxic
+                            to Pets</span>
+                    </div>
+
+                    <hr class="my-8 border-gray-200">
+
+                    <div class="mt-6">
+                        <h3 class="text-sm font-medium text-gray-900">Choose Size</h3>
+                        <div class="grid grid-cols-3 gap-3 mt-3">
+                            <button
+                                class="border rounded-md py-3 px-3 flex items-center justify-center text-sm font-medium uppercase hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-emerald-500 border-emerald-500 text-emerald-700 ring-2 ring-emerald-500">Small</button>
+                            <button
+                                class="border rounded-md py-3 px-3 flex items-center justify-center text-sm font-medium uppercase hover:bg-gray-50 border-gray-200 text-gray-900">Medium</button>
+                            <button
+                                class="border rounded-md py-3 px-3 flex items-center justify-center text-sm font-medium uppercase hover:bg-gray-50 border-gray-200 text-gray-900">Large</button>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 space-y-4">
+                        <h3 class="text-sm font-medium text-gray-900">Custom Upgrades</h3>
+                        <label
+                            class="flex items-center p-4 border rounded-lg cursor-pointer hover:bg-emerald-50 border-gray-200 transition-colors">
+                            <input type="checkbox"
+                                class="h-4 w-4 text-emerald-600 focus:ring-emerald-500 border-gray-300 rounded">
+                            <span class="ml-3 flex-1">Premium Ceramic Pot (+ $25.00)</span>
+                        </label>
+                        <label
+                            class="flex items-center p-4 border rounded-lg cursor-pointer hover:bg-emerald-50 border-gray-200 transition-colors">
+                            <input type="checkbox"
+                                class="h-4 w-4 text-emerald-600 focus:ring-emerald-500 border-gray-300 rounded">
+                            <span class="ml-3 flex-1">Mid-Century Wood Stand (+ $30.00)</span>
+                        </label>
+                    </div>
+
+                    <button
+                        class="mt-8 w-full bg-emerald-600 border border-transparent rounded-full py-4 px-8 flex items-center justify-center text-lg font-bold text-white hover:bg-emerald-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-emerald-500 transition-all shadow-xl shadow-emerald-200">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <section class="mt-20">
+                <h2 class="text-2xl font-bold text-gray-900 mb-8 border-l-4 border-emerald-500 pl-4">Care Requirements
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <div class="p-6 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-emerald-500 mb-4 flex justify-center">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.364l-.707-.707M15 12a3 3 0 11-6 0 3 3 0 016 0z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold">Light</h4>
+                        <p class="text-sm text-gray-500 mt-2">Bright, indirect sunlight. Direct sun can burn leaves.</p>
+                    </div>
+                    <div class="p-6 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-emerald-500 mb-4 flex justify-center">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold">Watering</h4>
+                        <p class="text-sm text-gray-500 mt-2">Water every 1-2 weeks. Let soil dry out between waterings.
+                        </p>
+                    </div>
+                    <div class="p-6 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-emerald-500 mb-4 flex justify-center">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15">
+                                </path>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold">Repotting</h4>
+                        <p class="text-sm text-gray-500 mt-2">Every 18-24 months in a pot 2" wider than current.</p>
+                    </div>
+                    <div class="p-6 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-red-500 mb-4 flex justify-center">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold">Toxicity</h4>
+                        <p class="text-sm text-gray-500 mt-2">Harmful if ingested by cats and dogs.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-24 border-t pt-16">
+                <div class="flex items-center justify-between mb-10">
+                    <h2 class="text-3xl font-bold text-gray-900">Plant Parent Tips</h2>
+                    <button
+                        class="bg-gray-900 text-white px-8 py-4 rounded-full text-sm font-semibold hover:bg-gray-800 transition-colors">Share
+                        Your Experience</button>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div
+                                class="w-10 h-10 bg-emerald-200 rounded-full flex items-center justify-center font-bold text-emerald-800">
+                                S</div>
+                            <div>
+                                <p class="text-sm font-bold">Sarah G.</p>
+                                <p class="text-xs text-gray-400">2 days ago</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 italic">"I started misting the leaves every morning and it's pushing out
+                            huge new fenestrations!"</p>
+                        <div class="mt-4 h-48 bg-gray-100 rounded-lg overflow-hidden">
+                            <div class="w-full h-full bg-emerald-50 flex items-center justify-center text-emerald-200">
+                                <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div
+                                class="w-10 h-10 bg-blue-200 rounded-full flex items-center justify-center font-bold text-blue-800">
+                                M</div>
+                            <div>
+                                <p class="text-sm font-bold">Marcus L.</p>
+                                <p class="text-xs text-gray-400">1 week ago</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 italic">"Make sure to wipe the dust off the leaves so they can breathe
+                            properly. It makes a huge difference."</p>
+                        <div class="mt-4 h-48 bg-gray-100 rounded-lg overflow-hidden">
+                            <div class="w-full h-full bg-emerald-50 flex items-center justify-center text-emerald-200">
+                                <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div
+                                class="w-10 h-10 bg-red-200 rounded-full flex items-center justify-center font-bold text-white">
+                                J</div>
+                            <div>
+                                <p class="text-sm font-bold">jacky chan.</p>
+                                <p class="text-xs text-gray-400">2 week ago</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 italic">" leaves so they can breathe
+                            properly. It makes a huge difference.And buy costly plants form here"</p>
+                        <div class="mt-4 h-48 bg-gray-100 rounded-lg overflow-hidden">
+                            <div class="w-full h-full bg-emerald-50 flex items-center justify-center text-emerald-200">
+                                <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- ### 5. About Blooming Oasis -->
+    <footer class="bg-emerald-950 text-emerald-50 py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-serif mb-6">About Blooming Oasis</h2>
+            <p class="text-lg leading-relaxed text-emerald-200">
+                Blooming Oasis began with a simple belief: everyone deserves a touch of nature indoors.
+                We don't just sell plants; we cultivate confidence. From our ethically sourced nurseries
+                to your doorstep, we ensure every leaf is healthy and every plant parent is equipped
+                with the knowledge to help their new companion thrive.
+            </p>
+            <div class="mt-10 flex justify-center gap-8 opacity-70">
+                <span>Est. 2024</span>
+                <span>•</span>
+                <span>Sustainably Grown</span>
+                <span>•</span>
+                <span>Lifetime Care Support</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

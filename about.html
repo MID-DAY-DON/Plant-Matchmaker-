@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Home</title>
+</head>
+
+<body>
+    <!-- navbar -->
+
+    <nav class="bg-green-800 w-full z-20 top-0 start-0 ">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <span class="self-center text-[25px] text-heading font-bold whitespace-nowrap">Plant Matchmaker</span>
+            </a>
+            <button data-collapse-toggle="navbar-default" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+                aria-controls="navbar-default" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14" />
+                </svg>
+            </button>
+            <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+                <ul
+                    class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+                    <li>
+                        <a href="home.html"
+                            class="block py-2 px-3 text-black hover:underline bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="product.html"
+                            class="block py-2 px-3 text-black hover:underline bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">Product</a>
+                    <li>
+                        <a href="about.html"
+                            class="block py-2 px-3 text-black hover:underline bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">About</a>
+                    </li>
+                    <li>
+                        <a href="contact.html"
+                            class="block py-2 px-3 text-black hover:underline bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                            aria-current="page">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- hero section -->
+
+    <div class="bg-stone-50 text-stone-800 font-sans">
+        <header class="relative h-[60vh] flex items-center justify-center bg-emerald-900 text-white overflow-hidden">
+            <div class="absolute inset-0 opacity-40">
+                <img src="images (1).jpeg" alt="Lush greenhouse" class="w-full h-full object-cover">
+            </div>
+            <div class="relative z-10 text-center px-4">
+                <h1 class="text-5xl md:text-7xl font-serif italic mb-4">Blooming Oasis</h1>
+                <p class="text-xl md:text-2xl font-light tracking-wide uppercase">Bringing the Wild, Home</p>
+            </div>
+        </header>
+        <section class="max-w-6xl mx-auto py-16 px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-serif text-emerald-900 mb-2">Our Botanical Collection</h2>
+                <div class="h-1 w-20 bg-emerald-500 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div
+                    class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:-translate-y-2">
+                    <img src="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&q=80&w=800"
+                        alt="Snake Plant" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h1 class="text-2xl font-serif text-emerald-800 mb-3">The Low-Light Hero</h1>
+                        <p class="text-stone-600 leading-relaxed">
+                            Perfect for beginners and dim corners, our Sansevieria thrives on neglect and purifies your
+                            air while you sleep.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:-translate-y-2">
+                    <img src="images (2).jpeg"
+                        alt="Monstera Deliciosa" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h1 class="text-2xl font-serif text-emerald-800 mb-3">Tropical Statement</h1>
+                        <p class="text-stone-600 leading-relaxed">
+                            Bring the jungle vibes home with the iconic Monstera. Its fenestrated leaves create a bold,
+                            architectural look in any room.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:-translate-y-2">
+                    <img src="images (3).jpeg"
+                        alt="Calathea" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h1 class="text-2xl font-serif text-emerald-800 mb-3">Living Art</h1>
+                        <p class="text-stone-600 leading-relaxed">
+                            With intricate patterns and deep purple undersides, the Calathea moves its leaves throughout
+                            the day to catch the light.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="max-w-4xl mx-auto py-20 px-6 text-center">
+            <h2 class="text-3xl font-serif mb-8 text-emerald-800">Our Roots</h2>
+            <div class="space-y-6 text-lg leading-relaxed text-stone-600">
+                <p>
+                    Blooming Oasis wasn’t born in a boardroom; it was born in the dirt. It began in a cramped,
+                    sun-starved apartment where our founders, Elara and Julian, realized that the disconnect between
+                    modern living and the natural world wasn't just a design flaw—it was a wellness crisis.
+                </p>
+                <p>
+                    Driven by the belief that every leaf is a lung for the home and every sprout a spark of joy, they
+                    spent years traveling to remote nurseries and studying botanical heritage. Their mission was simple:
+                    to bridge the gap between concrete and chlorophyll, making the transformative power of plants
+                    accessible to everyone, from the seasoned "plant parent" to the first-time grower.
+                </p>
+            </div>
+        </section>
+
+        <!-- ### 5. About Blooming Oasis -->
+        <footer class="bg-emerald-950 text-emerald-50 py-20 px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl font-serif mb-6">About Blooming Oasis</h2>
+                <p class="text-lg leading-relaxed text-emerald-200">
+                    Blooming Oasis began with a simple belief: everyone deserves a touch of nature indoors.
+                    We don't just sell plants; we cultivate confidence. From our ethically sourced nurseries
+                    to your doorstep, we ensure every leaf is healthy and every plant parent is equipped
+                    with the knowledge to help their new companion thrive.
+                </p>
+                <div class="mt-10 flex justify-center gap-8 opacity-70">
+                    <span>Est. 2024</span>
+                    <span>•</span>
+                    <span>Sustainably Grown</span>
+                    <span>•</span>
+                    <span>Lifetime Care Support</span>
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>
